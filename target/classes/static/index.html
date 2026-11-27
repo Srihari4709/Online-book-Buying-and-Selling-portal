@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ExamNest – Buy & Sell Exam Books</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap">
+<link rel="stylesheet" href="style.css"></head><body>
+<header class="top"><a href="#top" class="brand"><div class="logo">🎓</div><div><h1>ExamNest</h1><span>Exam books, topic wise</span></div></a>
+<div class="top-actions"><button class="btn soft" id="accBtn">👤 Login</button><button class="btn soft" id="regBtn">Register</button><button class="btn soft" id="dashBtn">Dashboard</button><button class="btn soft" id="transBtn">Transactions</button><button class="btn soft" id="cartBtn">🛒 Cart<span id="cc">0</span></button></div></header>
+
+<section class="hero" id="top"><span class="eye">EXAM PREPARATION BOOK MARKETPLACE</span>
+<h2>The right exam book, at a student-friendly price.</h2>
+<p>Pick your exam, choose the subject, and buy pre-owned guides, solved papers and mock tests — or sell the ones you've finished.</p>
+<a href="#browse" class="btn pri">Browse by topic</a> &nbsp; <a href="#sell" class="btn soft">Sell your books</a></section>
+<section class="stats"><div class="st"><b id="s1">–</b><span>Books available</span></div><div class="st"><b id="s2">–</b><span>Exam topics</span></div><div class="st"><b id="s3">–</b><span>Subjects</span></div><div class="st"><b>Up to 70%</b><span>Savings vs. new</span></div></section>
+
+<main class="wrap" id="browse">
+<h2 class="sec">Choose your exam</h2><p class="sub">Browse sample and student-listed books organized by exam topic. Open any book to see its details.</p>
+<div class="topics" id="topics"></div><div class="chips" id="chips"></div>
+<div class="bar"><input id="q" type="search" placeholder="Search title, subject or exam…">
+<select id="fc"><option value="">Any condition</option><option>Like New</option><option>Good</option><option>Fair</option></select>
+<select id="fs"><option value="">Newest first</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option><option value="off">Biggest discount</option><option value="title">Title A–Z</option></select></div>
+<div class="cnt" id="cnt"></div><div class="grid" id="grid"></div><div class="pg" id="pg"></div></main>
+
+<section class="sell" id="sell"><div><span class="eye">START SELLING</span><h2>Finished your exam? Pass the books on.</h2><p>List a guide in under a minute, set a fair price, and help the next aspirant while you earn.</p></div>
+<form class="form" id="sf">
+<input name="title" placeholder="Book name (e.g. Complete Guide)" required maxlength="180">
+<div class="row"><select name="topic" id="sT" required></select><select name="subject" id="sS" required></select></div>
+<div class="row"><select name="condition"><option>Like New</option><option>Good</option><option>Fair</option></select><input name="year" type="number" min="2000" max="2026" placeholder="Edition year" required></div>
+<div class="row"><input name="mrp" type="number" min="1" placeholder="Original price (₹)" required><input name="price" type="number" min="1" placeholder="Your price (₹)" required></div>
+<div class="row"><input name="seller" placeholder="Seller name (from your account)" readonly maxlength="100"><input name="city" placeholder="City" maxlength="40"></div>
+<textarea name="description" rows="3" placeholder="Book details (optional)" maxlength="1000"></textarea>
+<div class="fe" id="fe"></div><button class="btn pri full" type="submit">List my book</button></form></section>
+<footer><span><b>ExamNest</b> · Buy &amp; sell exam books online</span><span>© 2026</span></footer>
+
+<div class="md h" id="md"><div class="mc" id="mc"><button class="x" id="x" aria-label="Close">×</button><div id="mb"></div></div></div><div class="toast" id="tt"></div>
+
+<script src="script.js"></script></body></html>

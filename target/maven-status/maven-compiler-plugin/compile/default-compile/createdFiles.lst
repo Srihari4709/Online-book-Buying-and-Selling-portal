@@ -1,0 +1,4 @@
+com\examnest\DataSeeder.class
+com\examnest\ApiController.class
+com\examnest\ApiExceptionHandler.class
+com\examnest\ExamNestApplication.class
